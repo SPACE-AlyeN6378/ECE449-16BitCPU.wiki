@@ -1,1 +1,2 @@
-- [https://edaplayground.com/x/NmuL](ID/EX)
+- [ID/EX Pipeline](https://edaplayground.com/x/NmuL)
+- [EX/MEM Pipeline](https://edaplayground.com/x/MMfg)
